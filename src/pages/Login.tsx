@@ -5,8 +5,9 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Card, CardContent, CardHeader } from "@/components/ui/card";
-import { Shield, Eye, EyeOff, LogIn } from "lucide-react";
+import { Eye, EyeOff, LogIn } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
+import sigopLogo from "@/assets/sigop-logo.png";
 
 const Login = () => {
   const [email, setEmail] = useState("");
@@ -38,8 +39,8 @@ const Login = () => {
       <div className="w-full max-w-md space-y-6">
         {/* Header institucional */}
         <div className="text-center space-y-3">
-          <div className="mx-auto w-20 h-20 rounded-full bg-primary/20 border-2 border-primary/40 flex items-center justify-center">
-            <Shield className="h-10 w-10 text-[hsl(205,85%,55%)]" />
+          <div className="mx-auto w-24 h-24 rounded-full bg-primary/20 border-2 border-primary/40 flex items-center justify-center">
+            <img src={sigopLogo} alt="SIGOP Logo" className="h-16 w-16 object-contain" />
           </div>
           <div>
             <h1 className="text-2xl font-display font-bold text-white tracking-tight">SIGOP</h1>
